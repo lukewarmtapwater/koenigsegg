@@ -1,0 +1,47 @@
+.automotive {
+  padding: 30px 100px;
+}
+
+.models {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  padding: 20px 0;
+}
+
+.models > div {
+  position: relative;
+  max-width: 560px;
+  border-radius: 20px;
+}
+
+.models > div img {
+  border-radius: 5%;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  height: 90%;
+  padding: 30px;
+  justify-content: space-between;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.info p {
+  margin: 10px 30px;
+  color: black;
+}
+
+.jeska p {
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .automotive {
+    padding: 30px;
+  }
+}

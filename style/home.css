@@ -1,0 +1,54 @@
+body {
+  color: white;
+}
+
+.nav {
+  position: fixed;
+}
+
+.home {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  gap: 18px;
+  background:
+    linear-gradient(to top, rgba(0, 0, 0, 1), rgba(0, 0, 0, 0)),
+    url("/images/home.jpg");
+  background-position: center;
+  animation: zoomOut 0.5s ease-out forwards;
+  padding: 50px;
+  min-height: 100vh;
+}
+
+.home p {
+  margin-left: 15px;
+  max-width: min(100%, 60ch);
+}
+
+footer {
+  background-color: black;
+  color: white;
+}
+
+footer img {
+  filter: invert(1);
+}
+
+.lines a:hover {
+  color: white;
+}
+
+@keyframes zoomOut {
+  from {
+    background-size: 115%;
+  }
+  to {
+    background-size: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .home {
+    padding: 60px 20px;
+  }
+}

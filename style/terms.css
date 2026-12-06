@@ -1,0 +1,71 @@
+main {
+  padding: 20px 50px;
+}
+
+main p {
+  color: black;
+}
+
+.terms-content {
+  max-width: 850px;
+  margin: 40px auto 0;
+}
+
+.last-updated {
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #999;
+  font-weight: 600;
+  margin-bottom: 35px;
+}
+
+.terms-content .intro {
+  font-size: 17px;
+  line-height: 1.9;
+  color: #444;
+  margin-bottom: 65px;
+}
+
+.term {
+  padding: 30px 0;
+  border-top: 1px solid #e5e5e5;
+}
+
+.term h2 {
+  display: flex;
+  align-items: center;
+  margin: 0 0 22px;
+  letter-spacing: -0.5px;
+}
+
+.term h2 span {
+  color: #cda168;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-right: 18px;
+}
+
+.term p,
+.term li {
+  font-size: 14px;
+  line-height: 1.9;
+  color: #777;
+}
+
+.term p {
+  margin: 12px 0;
+}
+
+.term ul {
+  padding-left: 20px;
+  margin-top: 15px;
+}
+
+.term li {
+  padding-left: 8px;
+  margin-bottom: 8px;
+}
+
+.term li::marker {
+  color: #cda168;
+}

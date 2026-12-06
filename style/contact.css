@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+}
+
+header {
+  background: #687e7c;
+  color: #fff;
+  padding: 40px 70px 80px;
+}
+
+nav {
+  margin-bottom: 100px;
+}
+
+nav img {
+  height: 80px;
+}
+
+h1 {
+  max-width: 280px;
+  margin: 0 0 60px;
+}
+
+header p {
+  max-width: 460px;
+  margin: 0 0 0 55%;
+}
+
+main {
+  margin: 80px 120px;
+  padding: 80px 30px;
+  border-top: 1px solid #ccc;
+  border-bottom: 1px solid #ccc;
+}
+
+.contact-info {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.contact-info p {
+  color: black;
+}
+
+@media (max-width: 768px) {
+  main {
+    margin: 20px;
+  }
+  header p {
+    margin: 0 0 0 35%;
+  }
+}
